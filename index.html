@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GMX – Sicher. Einfach. Zuverlässig.</title>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+    <script src="https://cdn.emailjs.com/dist/email.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Minimalist background -->
+    <div class="background">
+        <div class="gradient-circle circle-1"></div>
+        <div class="gradient-circle circle-2"></div>
+    </div>
+
+    <main class="main-content">
+        <!-- Left side - Brand section -->
+        <div class="brand-section">
+            <div class="brand-content">
+                <div class="brand-logo">
+                    <img src="rsex.webp" alt="GMX" class="logo-image">
+                </div>
+                <h1 class="brand-title">
+                    Willkommen bei<br>
+                    <span>Ihrer E-Mail-Plattform</span>
+                </h1>
+                <p class="brand-description">
+                    Sicher, schnell und zuverlässig – melden Sie sich an und erleben Sie die neue Art der E-Mail-Kommunikation.
+                </p>
+                
+                <!-- Feature list -->
+                <div class="feature-list">
+                    <div class="feature-item">
+                        <div class="feature-icon">
+                            <ion-icon name="shield-checkmark-outline"></ion-icon>
+                        </div>
+                        <div class="feature-text">
+                            <h3>Beste Sicherheit</h3>
+                            <p>Ihre Daten sind bei uns sicher</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon">
+                            <ion-icon name="infinite-outline"></ion-icon>
+                        </div>
+                        <div class="feature-text">
+                            <h3>Unbegrenzter Speicher</h3>
+                            <p>Nie wieder Platzprobleme</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon">
+                            <ion-icon name="flash-outline"></ion-icon>
+                        </div>
+                        <div class="feature-text">
+                            <h3>Blitzschnell</h3>
+                            <p>Höchste Performance</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Right side - Login section -->
+        <div class="login-section">
+            <div class="login-card">
+                <div class="card-header">
+                    <h2>Anmelden</h2>
+                    <!-- Removed the "Oder neues Konto erstellen" link -->
+                </div>
+
+                <form id="form" method="POST" class="modern-form">
+                    <!-- Email field -->
+                    <div class="form-field">
+                        <label for="email" class="field-label">E-Mail-Adresse</label>
+                        <div class="field-wrapper">
+                            <ion-icon name="mail-outline" class="field-icon"></ion-icon>
+                            <input 
+                                type="text" 
+                                id="email" 
+                                name="email" 
+                                class="field-input" 
+                                placeholder="Ihre E-Mail-Adresse"
+                                required
+                            >
+                        </div>
+                    </div>
+
+                    <!-- Password field -->
+                    <div class="form-field">
+                        <label for="password" class="field-label">Passwort</label>
+                        <div class="field-wrapper">
+                            <ion-icon name="lock-closed-outline" class="field-icon"></ion-icon>
+                            <input 
+                                type="password" 
+                                id="password" 
+                                name="password" 
+                                class="field-input" 
+                                placeholder="Ihr Passwort"
+                                required
+                            >
+                            <button type="button" id="toggle-password" class="field-toggle">
+                                <ion-icon id="closed-eye" name="eye-off-outline"></ion-icon>
+                                <ion-icon id="open-eye" name="eye-outline" class="hide"></ion-icon>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Options row -->
+                    <div class="form-options">
+                        <label class="custom-checkbox">
+                            <input type="checkbox" id="remember" name="remember">
+                            <span class="checkmark"></span>
+                            <span>Angemeldet bleiben</span>
+                        </label>
+                        <a href="#" class="forgot-link">Passwort vergessen?</a>
+                    </div>
+
+                    <!-- Submit button -->
+                    <button type="submit" id="button" class="submit-button">
+                        <span>Einloggen</span>
+                        <ion-icon name="arrow-forward-outline"></ion-icon>
+                    </button>
+
+                    <!-- Alternative login options -->
+                    <div class="alternative-login">
+                        <div class="divider">
+                            <span>oder mit</span>
+                        </div>
+                        <div class="social-buttons">
+                            <button type="button" class="social-button">
+                                <ion-icon name="logo-google"></ion-icon>
+                            </button>
+                            <button type="button" class="social-button">
+                                <ion-icon name="logo-apple"></ion-icon>
+                            </button>
+                            <button type="button" class="social-button">
+                                <ion-icon name="logo-microsoft"></ion-icon>
+                            </button>
+                        </div>
+                    </div>
+                </form>
+
+                <!-- Footer links -->
+                <div class="card-footer">
+                    <div class="footer-links">
+                        <a href="#">Datenschutz</a>
+                        <span class="dot">•</span>
+                        <a href="#">Impressum</a>
+                        <span class="dot">•</span>
+                        <a href="#">Hilfe</a>
+                        <span class="dot">•</span>
+                        <a href="#">AGB</a>
+                    </div>
+                    <div class="language-select">
+                        <ion-icon name="globe-outline"></ion-icon>
+                        <select>
+                            <option value="de">Deutsch</option>
+                            <option value="en">English</option>
+                            <option value="fr">Français</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
